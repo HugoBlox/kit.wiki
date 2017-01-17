@@ -2,3 +2,6 @@ A full list of updates can be found in the commit log at https://github.com/gcus
 
 **2017-01-12 (ae0fa62):**
 `publication_types` and `[taxonomies]` added to `config.toml` for the new publication categorization and filter system
+
+**2017-01-17:**
+Code highlighting options added to `config.toml`.
