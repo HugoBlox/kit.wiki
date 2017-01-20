@@ -7,4 +7,4 @@ A full list of updates can be found in the commit log at https://github.com/gcus
 Code highlighting options added to `config.toml`.
 
 **2017-01-20:**
-Require Hugo v0.18. Optional `_index.md` files added to Example Site for Post, Talk, and Publication node pages.
+Require Hugo v0.18. Optional `_index.md` files added to Example Site for Post, Talk, and Publication node pages. Allows for a custom title and content to appear on node pages.
