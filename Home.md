@@ -1,1 +1,1 @@
-Welcome to the hugo-academic wiki!
+Welcome to the Academic wiki!
