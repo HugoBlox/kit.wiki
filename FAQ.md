@@ -8,3 +8,19 @@ Academic is a website *framework* rather than just a *theme*. Therefore, you mus
 **Publications and other content are not sorted by newest first**
 
 Hugo/TOML require that the value for the `date` field should be in TOML format, as per the `content/publication/` files in the Example Site. If you want to use a partial date, such as year, you should still complete a full date to make a valid TOML date format - just use `00` or `01` for the unused parts of the date.
+
+**Issue parsing LaTeX in publication abstract**
+
+Let's consider the following LaTeX which fails to parse correctly:
+
+abstract = "${O(d_{\max})}$"
+
+This is a side effect of Academic and Hugo attempting to parse TOML, Markdown and LaTeX content in the abstract. The solution is to:
+
+- escape each LaTeX backslash (`\`) with an extra backslash, yielding `\\`
+- escape each LaTeX underscore (`_`) with two backslashes, yielding `\\_`.
+
+Hence, in the above example, we'll get:
+
+    abstract = "${O(d\\_{\\max})}$"
+
