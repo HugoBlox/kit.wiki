@@ -20,7 +20,7 @@ This is a side effect of Academic and Hugo attempting to parse TOML, Markdown an
 - escape each LaTeX backslash (`\`) with an extra backslash, yielding `\\`
 - escape each LaTeX underscore (`_`) with two backslashes, yielding `\\_`.
 
-Hence, in the above example, we'll get:
+Hence, editing the above example, we get:
 
     abstract = "${O(d\\_{\\max})}$"
 
