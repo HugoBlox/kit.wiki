@@ -13,7 +13,7 @@ Hugo/TOML require that the value for the `date` field should be in TOML format, 
 
 Let's consider the following LaTeX which fails to parse correctly:
 
-abstract = "${O(d_{\max})}$"
+    abstract = "${O(d_{\max})}$"
 
 This is a side effect of Academic and Hugo attempting to parse TOML, Markdown and LaTeX content in the abstract. The solution is to:
 
