@@ -24,7 +24,7 @@ Hence, editing the above example, we get:
 
     abstract = "${O(d\\_{\\max})}$"
 
-Cannot achieve line break in LaTeX Mathjax code
+**Cannot achieve line break in multiline equation (LaTeX/Mathjax)**
 
 `\\` usually achieves a line break in a multiline LaTeX/Mathjax equation, but due to Hugo's Markdown parser it doesn't.
 
