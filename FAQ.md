@@ -24,3 +24,16 @@ Hence, editing the above example, we get:
 
     abstract = "${O(d\\_{\\max})}$"
 
+Cannot achieve line break in LaTeX Mathjax code
+
+`\\` usually achieves a line break in a multiline LaTeX/Mathjax equation, but due to Hugo's Markdown parser it doesn't.
+
+Solution: use 6 backslashes for a line break, for example:
+It's an issue with how Hugo's Markdown parser works. The workaround is to use 6 backslashes for a Mathjax linebreak:
+
+```
+$$\begin{eqnarray} 
+y &=& 1+1   \\\\\\
+&=& 2
+\end{eqnarray}$$
+```
