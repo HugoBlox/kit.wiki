@@ -4,6 +4,9 @@ Common questions and answers will be listed here.
 
 Academic is a website *framework* rather than just a *theme*. Therefore, you must follow the full installation guide found on the Demo/Documentation website or in the Github Readme. If you still have problems, first try running Hugo on the Academic Example Site found in the `themes/academic/exampleSite` folder and then compare the configuration parameters in the Example Site's `config.toml` and content files with the files in your existing site.
 
+**Hosting your site with Netlify or Cloudflare and experience strange behavior such as filters not working?**
+
+Disable post-processing steps such as *minification* in your Netlify/Cloudflare admin panel.
 
 **Publications and other content are not sorted by newest first**
 
